@@ -12,3 +12,6 @@ a { color: var(--green); }
 nav { margin-top: 48px; padding-top: 18px; border-top: 1px solid #1E3A5F; font-size: 15px; }
 nav a { margin-right: 18px; }
 ul { padding-left: 22px; }
+.top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.top .links a { margin-left: 18px; font-size: 15px; }
+.yt { border-left: 4px solid #FF0000; background: #10294A; padding: 12px 16px; border-radius: 6px; }
